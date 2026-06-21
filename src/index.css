@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: #cbd5e1;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+::selection {
+  background: #5eead4;
+  color: #0f172a;
+}
